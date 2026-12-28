@@ -529,9 +529,9 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
     <a class="btn-pkg" href="#paquetes">Ver paquetes ↓</a>
   </div>
   <div class="hero-stats">
-    <div class="stat"><div class="stat-n">4</div><div class="stat-l">Paquetes listos</div></div>
+    <div class="stat"><div class="stat-n">5</div><div class="stat-l">Experiencias</div></div>
     <div class="stat"><div class="stat-n">30 min</div><div class="stat-l">Instalación</div></div>
-    <div class="stat"><div class="stat-n">100"</div><div class="stat-l">Pantalla incluida</div></div>
+    <div class="stat"><div class="stat-n">100"</div><div class="stat-l">Pantalla disponible</div></div>
     <div class="stat"><div class="stat-n">Mérida</div><div class="stat-l">Con servicio</div></div>
   </div>
 </section>
@@ -608,7 +608,7 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="stag">Experiencias LUMIK</span>
-      <h2 class="sttl">Cuatro paquetes.<br>Sin letra chica.</h2>
+      <h2 class="sttl">Cinco experiencias.<br>Sin letra chica.</h2>
       <p class="ssub">Elige el que se ajuste a tu evento. Todos incluyen instalación, prueba y retiro.</p>
     </div>
     <div class="pkg-v2-grid">
@@ -670,6 +670,28 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
         <a class="pkgv2-cta ghost" href="https://wa.me/529992171955?text=Hola%2C+quiero+cotizar+LUMIK+Special+para+mi+evento." target="_blank" onclick="trackWA('pkg-special')">Cotizar Special</a>
       </div>
 
+    </div>
+
+    <!-- LUMIK Gaming -->
+    <div class="audio-block reveal" id="gaming">
+      <div class="audio-copy">
+        <span class="stag">LUMIK Gaming</span>
+        <h3>Tu próxima partida, en grande.</h3>
+        <p>Convierte una reunión, cumpleaños o noche entre amigos en una experiencia de videojuegos con PS5 y proyección instalada.</p>
+        <ul class="audio-list">
+          <li>Consola PlayStation 5 y proyector</li>
+          <li>Instalación, prueba y retiro incluidos</li>
+          <li>Pantalla 100&quot; opcional si no tienes una pared adecuada</li>
+          <li>Audífonos compatibles disponibles como complemento con costo adicional</li>
+        </ul>
+        <p class="audio-cond">Validamos espacio, luz, superficie de proyección, juegos, controles y accesorios antes de confirmar.</p>
+      </div>
+      <div class="audio-price-box">
+        <div class="audio-price-label">Paquete base a medida</div>
+        <div class="audio-price-main">Bajo pedido</div>
+        <div class="audio-price-sub">PS5 + proyector · Pantalla y audífonos opcionales</div>
+        <a class="pkgv2-cta outline" href="#cfg-gaming" style="display:flex;margin-top:1.2rem" onclick="selectGaming()">Armar experiencia Gaming</a>
+      </div>
     </div>
 
     <!-- Audio especializado -->
@@ -777,6 +799,28 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
             <input type="checkbox" data-name="Mesa auxiliar premium" data-price="0" data-bp="1" onchange="cfgUpdate(this)">
             <div class="cfg-item-name">Mesa auxiliar premium<small>Mesa de apoyo para café, botanas, laptop o accesorios</small></div>
             <span class="cfg-item-price bp-tag">Bajo pedido</span>
+          </label>
+        </div>
+
+        <div class="cfg-gap"></div>
+
+        <!-- LUMIK Gaming -->
+        <div class="cfg-section-head" id="cfg-gaming">Gaming · Bajo pedido</div>
+        <div class="cfg-items">
+          <label class="cfg-item">
+            <input id="gaming-base" type="checkbox" data-name="LUMIK Gaming (PS5 + proyector)" data-price="0" data-bp="1" onchange="cfgUpdate(this)">
+            <div class="cfg-item-name">LUMIK Gaming<small>PS5, proyector, instalación, prueba y retiro</small></div>
+            <span class="cfg-item-price bp-tag">Bajo pedido</span>
+          </label>
+          <label class="cfg-item">
+            <input id="gaming-screen" data-gaming-extra="1" type="checkbox" data-name="Gaming: pantalla 100 pulgadas opcional" data-price="0" data-bp="1" onchange="cfgUpdate(this)">
+            <div class="cfg-item-name">Pantalla 100"<small>Opcional para Gaming, si no hay una pared adecuada</small></div>
+            <span class="cfg-item-price bp-tag">Adicional</span>
+          </label>
+          <label class="cfg-item">
+            <input id="gaming-headphones" data-gaming-extra="1" type="checkbox" data-name="Gaming: audífonos compatibles" data-price="0" data-bp="1" onchange="cfgUpdate(this)">
+            <div class="cfg-item-name">Audífonos compatibles<small>Complemento opcional con costo adicional, sujeto a disponibilidad</small></div>
+            <span class="cfg-item-price bp-tag">Adicional</span>
           </label>
         </div>
 
@@ -919,6 +963,7 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
               <option>Presentación ejecutiva</option>
               <option>Capacitación</option>
               <option>Lanzamiento</option>
+              <option>Gaming / videojuegos</option>
               <option>Reunión privada</option>
               <option>Otro</option>
             </select>
@@ -962,6 +1007,7 @@ footer{background:#030b14;border-top:1px solid var(--g60);padding:2.5rem 1.5rem 
               <span class="chip" onclick="toggleChip(this)">Presentación</span>
               <span class="chip" onclick="toggleChip(this)">Capacitación</span>
               <span class="chip" onclick="toggleChip(this)">Cumpleaños</span>
+              <span class="chip" onclick="toggleChip(this)">Gaming / videojuegos</span>
               <span class="chip" onclick="toggleChip(this)">Reunión privada</span>
               <span class="chip" onclick="toggleChip(this)">Otro</span>
             </div>
@@ -1113,7 +1159,24 @@ document.querySelectorAll('.modal-bg').forEach(m=>{
 let cfgCart = { priced:[], bp:[] }; // priced: { name, price }, bp: { name }
 let cfgConsentGiven = false;
 
+function selectGaming() {
+  const base = document.getElementById('gaming-base');
+  if (!base.checked) { base.checked = true; cfgUpdate(base); }
+  fbTrack('ViewContent',{content_name:'LUMIK Gaming'});
+}
+
 function cfgUpdate(cb) {
+  const base = document.getElementById('gaming-base');
+  if (cb.dataset.gamingExtra === '1' && cb.checked && !base.checked) {
+    base.checked = true;
+    cfgUpdate(base);
+  }
+  if (cb === base && !cb.checked) {
+    document.querySelectorAll('[data-gaming-extra="1"]:checked').forEach(extra => {
+      extra.checked = false;
+      cfgUpdate(extra);
+    });
+  }
   const label = cb.closest('.cfg-item');
   const name  = cb.dataset.name;
   const price = parseInt(cb.dataset.price, 10);
@@ -1121,8 +1184,8 @@ function cfgUpdate(cb) {
   label.classList.toggle('checked', cb.checked);
 
   if (cb.checked) {
-    if (isBp) { cfgCart.bp.push({ name }); }
-    else       { cfgCart.priced.push({ name, price }); }
+    if (isBp) { if (!cfgCart.bp.some(i=>i.name===name)) cfgCart.bp.push({ name }); }
+    else       { if (!cfgCart.priced.some(i=>i.name===name)) cfgCart.priced.push({ name, price }); }
   } else {
     if (isBp) { cfgCart.bp = cfgCart.bp.filter(i=>i.name!==name); }
     else       { cfgCart.priced = cfgCart.priced.filter(i=>i.name!==name); }
@@ -1137,7 +1200,10 @@ function cfgUpdate(cb) {
   // Recomendaciones
   const rec = document.getElementById('cfg-rec');
   const total = cfgCart.priced.length + cfgCart.bp.length;
-  if (subtotal > 3500) {
+  if (base.checked) {
+    rec.innerHTML = '<strong>LUMIK Gaming:</strong> validaremos la superficie, los accesorios y los juegos antes de confirmar el precio final.';
+    rec.classList.add('show');
+  } else if (subtotal > 3500) {
     rec.innerHTML = '💡 <strong>Tu evento puede requerir una solución Special a medida.</strong> Cotizamos según tus requerimientos.';
     rec.classList.add('show');
   } else if (subtotal > 2490) {
@@ -1163,6 +1229,8 @@ function cfgUpdateCTA() {
 }
 
 function cfgSendWA() {
+  const hasItems = cfgCart.priced.length > 0 || cfgCart.bp.length > 0;
+  if (!hasItems || (cfgCart.bp.length > 0 && !document.getElementById('cfg-consent-cb').checked)) return;
   const subtotal = cfgCart.priced.reduce((s,i)=>s+i.price,0);
   const pricedList = cfgCart.priced.map(i=>`- ${i.name}: $${i.price.toLocaleString('es-MX')}`).join('\n');
   const bpList     = cfgCart.bp.map(i=>`- ${i.name}`).join('\n');
